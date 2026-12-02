@@ -15,7 +15,8 @@ app.use(express.urlencoded({ extended: true }));
 // In-memory data store for active tasks
 let tasks = [
   { id: 1, title: 'Initialize GitHub Repository', status: 'Completed' },
-  { id: 2, title: 'Deploy Web Service to Render PaaS', status: 'In Progress' }
+  { id: 2, title: 'Deploy Web Service to Render PaaS', status: 'In Progress' },
+  { id: 3, title: 'Execute CI/CD Pipeline Update', status: 'Pending' }
 ];
 
 // 1. Main Web Interface Route
